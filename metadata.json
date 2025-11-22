@@ -1,0 +1,7 @@
+{
+  "name": "Gemini Max Pro Builder",
+  "description": "A professional AI-powered idea builder interface inspired by Google AI Studio.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
